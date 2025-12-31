@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes flicker {
+  0%, 100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+@keyframes flickerSlow {
+  0%, 100% {
+    opacity: 0.1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.animate-flicker {
+  opacity: 0.15;
+  animation: flicker 4s ease-in-out infinite;
+}
+
+.animate-flicker-slow {
+  opacity: 0.1;
+  animation: flickerSlow 6s ease-in-out infinite;
+}
